@@ -1,0 +1,41 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap');
+
+
+body {
+  margin: 0;
+  background-color: #2f2f2f;
+  color: #f8f8f8;
+  font-family: Orbitron, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  justify-content: space-around;
+}
+
+.container p {
+  font-size: 1.2rem;
+}
+
+/* .player1-container, .player2-container {
+  border: 1px solid #f8f8f8;
+  width: 120px;
+  height: 120px;
+  border-radius: 0.5rem;
+  text-align: center;
+} */
+
+button {
+  padding: 0.2em 0.5em;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+}
+
+button:hover {
+  cursor: pointer;
+}
